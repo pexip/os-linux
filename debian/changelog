@@ -1,3 +1,12 @@
+linux (6.18.67-1+pexip25u1) pexip-trixie; urgency=medium
+
+  * New upstream release
+  * debian/patches/debian/export-symbols-needed-by-binder.patch
+    debian/patches/debian/tools-perf-install-python-bindings.patch
+    Remove Fuzz
+
+ -- Vincent Sanders <vince@pexip.com>  Wed, 09 Dec 2026 10:35:59 +0000
+
 linux (6.18.64-1+pexip25u1) pexip-trixie; urgency=medium
 
   * New upstream release
